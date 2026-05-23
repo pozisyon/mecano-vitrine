@@ -1,0 +1,52 @@
+.page-hero {
+  padding: 90px 0;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+
+  p {
+    max-width: 700px;
+    color: #cbd5e1;
+    font-size: 1.1rem;
+  }
+}
+
+.actions {
+  margin-top: 28px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+
+  .btn-outline {
+    background: transparent;
+    color: white;
+    border-color: #475569;
+  }
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.checklist p {
+  font-weight: 800;
+  color: var(--dark);
+}
+
+.cta {
+  padding: 90px 0;
+  background: #fff7ed;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .page-hero {
+    padding: 60px 0;
+  }
+
+  .split {
+    grid-template-columns: 1fr;
+  }
+}

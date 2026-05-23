@@ -1,0 +1,19 @@
+<header class="navbar">
+  <div class="container nav-inner">
+    <a routerLink="/" class="logo" (click)="close()">Mecano</a>
+
+    <button class="menu-btn" (click)="toggle()">
+      ☰
+    </button>
+
+    <nav [class.open]="open">
+      <a routerLink="/how-it-works" (click)="close()">How it works</a>
+      <a routerLink="/drivers" (click)="close()">Drivers</a>
+      <a routerLink="/mechanics" (click)="close()">Mechanics</a>
+      <a routerLink="/pricing" (click)="close()">Pricing</a>
+      <a routerLink="/trust-safety" (click)="close()">Safety</a>
+      <a routerLink="/contact" (click)="close()">Contact</a>
+      <a routerLink="/download" class="btn btn-primary" (click)="close()">Download</a>
+    </nav>
+  </div>
+</header>

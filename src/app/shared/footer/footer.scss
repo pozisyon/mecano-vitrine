@@ -1,0 +1,43 @@
+.footer {
+  background: var(--dark);
+  color: white;
+  padding: 70px 0 30px;
+
+  p {
+    color: #cbd5e1;
+    max-width: 360px;
+  }
+
+  a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin: 10px 0;
+  }
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 32px;
+}
+
+.store {
+  border: 1px solid #334155;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.copyright {
+  border-top: 1px solid #334155;
+  margin-top: 40px;
+  padding-top: 24px;
+  color: #94a3b8;
+}
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
